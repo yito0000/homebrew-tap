@@ -6,25 +6,25 @@ cask "repowiki" do
     end
   end
 
-  version "1.2.0"
+  version "1.3.0"
 
   on_macos do
     on_arm do
-      sha256 "93aadf25bc73ff3e155531b1b600f2d2182cc690e927104c7269f62f6d40b1fa"
+      sha256 "035f571cc5ba99df5a877288d3d3575b9cee20063e99e47950aa5dd1c38fe6de"
       url "https://github.com/yito0000/repowiki/releases/download/v#{version}/repowiki_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2c70860cf2f09db23b3999992cfb2905595fb021a8efed2503a2d6a4d0992219"
+      sha256 "189ce294816c7d8e99ed840910d946321a0b239dd85d5b10f3cb280ef1d76f69"
       url "https://github.com/yito0000/repowiki/releases/download/v#{version}/repowiki_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "c4ebacaa776dc0535e434b48fcba5c5b1223f2894c1c96b13dbcb3fd8c4c4859"
+      sha256 "beeb6bc9abbafeacb47ffd91c719de1c89fee07aa376f5aa8091f0d639b41546"
       url "https://github.com/yito0000/repowiki/releases/download/v#{version}/repowiki_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "12c793f6cba50798ed655cae4779624233f261e11f605b7cd53f4ff10230d28c"
+      sha256 "356c8e40b49fd9c480916ed38d997ddd751f90d0d592c3ae65a0f5cfd0a3f1fc"
       url "https://github.com/yito0000/repowiki/releases/download/v#{version}/repowiki_#{version}_linux_amd64.tar.gz"
     end
   end
